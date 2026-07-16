@@ -1,0 +1,38 @@
+# Keil MDK 生成文件
+*.o
+*.d
+*.crf
+*.dep
+*.htm
+*.sct
+*.map
+*.lnp
+*.axf
+*.hex
+*.bin
+*.iex
+
+# Keil 调试与临时文件
+*.bak
+*.lst
+*.tra
+*.uvoptx
+*.uvguix.*
+DebugConfig/
+JLinkLog.txt
+
+# 输出目录
+Obj/
+Listings/
+Output/
+Debug/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+Thumbs.db
+.DS_Store
